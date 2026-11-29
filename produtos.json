@@ -1,5 +1,22 @@
 [
  {
+  "id": "58219091157",
+  "nome": "Cortina LED Natal",
+  "titulo": "Cortina LED Natal 3M Estrela Floco de Neve Rena Pisca Pisca Bivolt 8 Funções Luz Quente e Colorida",
+  "preco": 39.8,
+  "de": 69.82,
+  "off": 43,
+  "nota": 4.9,
+  "curtidas": null,
+  "vendas": 4000,
+  "link": "https://s.shopee.com.br/gS1rYTq5e",
+  "reel": null,
+  "quando": "2026-11-29T13:50:48",
+  "rotulo": "Parte 1",
+  "serie": "Achadinhos Shopee",
+  "num": 1
+ },
+ {
   "id": "19697980846",
   "nome": "Ventilador Luminária Led",
   "titulo": "Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Bocal E27 Teto 3 Cores Luz Branco Amarelo Bivolt",
@@ -12,6 +29,8 @@
   "link": "https://s.shopee.com.br/9pgG0Pdtbe",
   "reel": "https://www.instagram.com/reel/DgVI00ri4pQ/",
   "quando": "2026-11-29T12:21:01",
+  "rotulo": null,
+  "serie": null,
   "num": 3
  },
  {
@@ -27,6 +46,8 @@
   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1611271950%2F58251737363&affiliate_id=18179990012&sub_id=igbio",
   "reel": "https://www.instagram.com/reel/DgG4k7Py_OL/",
   "quando": "2026-11-23T23:29:33",
+  "rotulo": null,
+  "serie": null,
   "num": 2
  },
  {
@@ -42,6 +63,8 @@
   "link": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F53267157927&affiliate_id=18179990012&sub_id=igbio",
   "reel": "https://www.instagram.com/reel/DgF_OSISOHZ/",
   "quando": "2026-11-23T15:08:23",
+  "rotulo": null,
+  "serie": null,
   "num": 1
  }
 ]
